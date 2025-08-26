@@ -36,3 +36,12 @@ a{
     color: #ffffff;
     transition: 0.3s;
 }
+.card{
+    background-color: #ffffff;
+    color: #001C43;
+}
+.VerMais{
+    background-color: #001C43;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
